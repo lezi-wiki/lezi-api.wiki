@@ -28,6 +28,8 @@ Return Example:
 }
 ```
 
+[点此尝试](https://api.lezi.wiki/api/v1/QingSong/json)
+
 ---
 
 - **/api/v1/speaker/{speaker}/json**
@@ -52,6 +54,8 @@ Return Example:
 }
 ```
 
+[点此尝试](https://api.lezi.wiki/api/v1/speaker/Spruce%20sapling/json)
+
 ---
 
 ## Text
@@ -70,6 +74,8 @@ Return Example:
 我在酝酿着一场巨变
 ```
 
+[点此尝试](https://api.lezi.wiki/api/v1/QingSong/text)
+
 ---
 
 - **/api/v1/speaker/{speaker}/text**
@@ -85,6 +91,8 @@ Return Example:
 ```
 他在你群里面暴露我住址
 ```
+
+[点此尝试](https://api.lezi.wiki/api/speaker/v1/Spruce%20sapling/text)
 
 ---
 
@@ -107,3 +115,5 @@ Return Example:
     }
 }
 ```
+
+[点此尝试](https://api.lezi.wiki/api/v1/global)
