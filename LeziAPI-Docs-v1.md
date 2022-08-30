@@ -1,5 +1,3 @@
-# LeziAPI Docs V1
-
 **Sorry, currently we only have Chinese documents, English documents are not translated at the moment**
 
 注：如果想单纯看一些搞笑言语，请使用text类型的API；如果想要代码中调用还是建议JSON类型的API；Global模式仅支持JSON类型的API，是基于整个数据库文件进行随机检索，不分来源和说出言语的人。
